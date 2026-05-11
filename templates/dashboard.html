@@ -1,0 +1,32 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h2 class="mb-4">Dashboard Overview</h2>
+
+<div class="row g-4">
+
+    <div class="col-md-4">
+        <div class="card p-4 shadow text-center">
+            <h6>Total Projects</h6>
+            <h2>{{ total }}</h2>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="card p-4 shadow text-center">
+            <h6>Completed</h6>
+            <h2 class="text-success">{{ completed }}</h2>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="card p-4 shadow text-center">
+            <h6>Pending</h6>
+            <h2 class="text-danger">{{ pending }}</h2>
+        </div>
+    </div>
+
+</div>
+
+{% endblock %}

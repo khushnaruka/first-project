@@ -1,0 +1,39 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h2 class="mb-4">Projects</h2>
+
+<table class="table table-striped bg-white shadow">
+    <thead>
+        <tr>
+            <th>Title</th>
+            <th>Progress</th>
+            <th>Mentor</th>
+            <th>File</th>
+            <th>Action</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        {% for p in projects %}
+        <tr>
+            <td>{{ p.title }}</td>
+            <td>{{ p.progress }}%</td>
+            <td>{{ p.mentor }}</td>
+            <td><a href="/uploads/{{ p.filename }}">View</a></td>
+            <td>
+                <a <td>
+    {% if p.filename %}
+        <a href="/uploads/{{ p.filename }}">View</a>
+    {% else %}
+        <span class="text-muted">No file</span>
+    {% endif %}
+</td>
+            </td>
+        </tr>
+        {% endfor %}
+    </tbody>
+</table>
+
+{% endblock %}

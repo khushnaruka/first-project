@@ -1,0 +1,57 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<div class="container mt-4">
+
+    <h2 class="mb-4">Add New Project</h2>
+
+    <div class="row">
+        <div class="col-md-6">
+
+            <form method="POST" enctype="multipart/form-data" class="shadow p-4 bg-white rounded">
+
+                <!-- Title -->
+                <div class="mb-3">
+                    <label class="form-label">Project Title</label>
+                    <input type="text" name="title" class="form-control" placeholder="Enter title" required>
+                </div>
+
+                <!-- Description -->
+                <div class="mb-3">
+                    <label class="form-label">Description</label>
+                    <input type="text" name="description" class="form-control" placeholder="Short description">
+                </div>
+
+                <!-- Progress -->
+                <div class="mb-3">
+                    <label class="form-label">Progress (%)</label>
+                    <input type="number" name="progress" class="form-control" placeholder="0 - 100" min="0" max="100">
+                </div>
+
+                <!-- Mentor -->
+                <div class="mb-3">
+                    <label class="form-label">Mentor Name</label>
+                    <input type="text" name="mentor" class="form-control" placeholder="Mentor name">
+                </div>
+
+                <!-- File Upload -->
+                <div class="mb-3">
+                    <label class="form-label">Upload File (Optional)</label>
+                    <input type="file" name="file" class="form-control">
+                    <small class="text-muted">You can upload any file or skip this</small>
+                </div>
+
+                <!-- Submit -->
+                <button type="submit" class="btn btn-primary w-100">
+                    Add Project
+                </button>
+
+            </form>
+
+        </div>
+    </div>
+
+</div>
+
+{% endblock %}
